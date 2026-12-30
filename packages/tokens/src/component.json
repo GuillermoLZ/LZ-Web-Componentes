@@ -1,0 +1,10 @@
+{
+  "component": {
+    "button": {
+      "background": { "value": "{semantic.color.action}" },
+      "hover": { "value": "{semantic.color.actionHover}" },
+      "radius": { "value": "{semantic.radius.control}" }
+    },
+    "input": { "border": { "value": "{semantic.color.border}" } }
+  }
+}

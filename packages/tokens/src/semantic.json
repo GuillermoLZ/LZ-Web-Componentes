@@ -1,0 +1,17 @@
+{
+  "semantic": {
+    "color": {
+      "action": { "value": "{global.color.violet.500}" },
+      "actionHover": { "value": "{global.color.violet.700}" },
+      "text": { "value": "{global.color.slate.900}" },
+      "muted": { "value": "{global.color.slate.600}" },
+      "surface": { "value": "{global.color.white}" },
+      "subtle": { "value": "{global.color.slate.100}" },
+      "border": { "value": "{global.color.slate.300}" },
+      "success": { "value": "{global.color.green}" },
+      "danger": { "value": "{global.color.red}" },
+      "warning": { "value": "{global.color.amber}" }
+    },
+    "radius": { "control": { "value": "{global.radius.medium}" } }
+  }
+}

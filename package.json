@@ -1,0 +1,23 @@
+{
+  "name": "lit-design-system-lab",
+  "private": true,
+  "engines": { "node": ">=22.12.0" },
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "npm run build:tokens && npm run dev --workspace @ds-lab/docs",
+    "start": "npm run dev",
+    "build:tokens": "npm run build --workspace @ds-lab/tokens",
+    "build": "npm run build:tokens && npm run build --workspace @ds-lab/docs",
+    "test": "npm run build:tokens && npm run test --workspace @ds-lab/components",
+    "test:visual": "npm run build:tokens && playwright test",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "npm run build:tokens && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.0",
+    "@playwright/test": "^1.51.0",
+    "vite": "^8.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@ds-lab/integrations",
+  "version": "0.1.0",
+  "type": "module",
+  "files": ["src"],
+  "exports": { ".": "./src/index.js" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com", "access": "restricted" },
+  "dependencies": { "lit": "^3.3.0" }
+}

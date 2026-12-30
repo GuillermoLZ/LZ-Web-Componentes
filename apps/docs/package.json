@@ -1,0 +1,9 @@
+{
+  "name": "@ds-lab/docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --host 127.0.0.1", "build": "vite build" },
+  "dependencies": { "@ds-lab/components": "*", "@ds-lab/tokens": "*", "lit": "^3.3.0" },
+  "devDependencies": { "vite": "^8.0.0" }
+}
